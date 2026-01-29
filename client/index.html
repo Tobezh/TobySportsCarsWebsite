@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang = "en-us">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <title>TobySportsCars</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#" data-section="Introduction">TobySportsCars</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#" data-section="Introduction">Introduction</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#" data-section="Cars">Cars</a>   
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#" data-section="CarVoting">Car Vote</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#" data-section="AddCarForm">Add Car</a>
+                </li>
+            </ul>
+            </div>
+        </div>
+        </nav>  
+
+        <!-- Bootstrap toast container for error notifications -->
+        <div id="ToastArea" class="toast-container position-fixed top-0 end-0 p-3" style="z-index: 1080;"></div>
+
+        <!-- Introduction Paragraph -->
+        <div id='Introduction' class="container mt-5 pt-5 textbox-style">
+            <h1>Introduction</h1>
+            <p>My name is Toby Greenwood and I have a passion for sports cars. Whenever I am walking I am always on the lookout for any treasures which may be driving down the road (although you can usually hear them before you see them!) The first 5 Cars in the list are my favourite cars and then after that is a list of interesting cars added by other users.  </p>
+        </div>
+
+        <div id="Cars" class="container mt-5 textbox-style">
+            <h1>Collection of Interesting Cars</h1>
+            <div id="carsList">
+                <!-- Cars will be loaded dynamically from cars.json -->
+            </div>
+        </div>
+
+        <!-- Table -->
+        <div class="container mt-5 textbox-style">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th scope="col">Car Name</th>
+                        <th scope="col">Year</th>
+                        <th scope="col">Horsepower</th>
+                        <th scope="col">0-60 mph</th>
+                        <th scope="col">Weight</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- Car Voting Form -->
+        <div class="container mt-5 textbox-style" id="CarVoting">
+            <h1>Vote for your favourite car!</h1>
+            <form id="voteForm">
+                <select class="form-select mt-3" aria-label="Select your favourite car" id="CarVote">
+                    <option selected>Open this select menu</option>
+                    <!-- Options loaded dynamically -->
+                </select>
+                <button type="submit" class="btn btn-primary mt-3" id="VoteButton">Submit Vote</button>
+            </form>
+        </div>
+
+        <!-- Vote Results -->
+        <div id="VoteResults" class="container mt-5 textbox-style">
+            <h1>Vote Results</h1>
+            <div id="votesList">
+                <!-- Votes will be loaded dynamically from votes.json -->
+            </div>
+        </div>
+
+        <!-- Adding Car Form -->
+        <div id="AddCarForm" class="container mt-5 textbox-style">
+            <h1>Add your own favourite car!</h1>
+            <h6 style="color:blue; opacity: 0.6;">DO NOT submit personal information as data storage is not secure</h6>
+            <form id="addCarForm">
+                <div class="mb-3 mt-3">
+                    <label for="carName" class="form-label">Car Name</label>
+                    <input type="text" class="form-control" id="carName" placeholder="Enter car name">
+                </div>
+                <div class ="mb-3">
+                    <label for="carDescription" class="form-label">Description</label>
+                    <input type="text" class="form-control" id="carDescription" placeholder="Enter car description">
+                </div>
+                <div class ="mb-3">
+                    <label for="carImageURL" class="form-label">Image URL</label>
+                    <input type="url" class="form-control" id="carImageURL" placeholder="Paste image URL (e.g., https://example.com/image.jpg)">
+                </div>
+                <div class ="mb-3">
+                    <label for="carYear" class="form-label">Year</label>
+                    <input type="number" class="form-control" id="carYear" placeholder="Enter year">
+                </div>
+                <div class ="mb-3">
+                    <label for="carHorsepower" class="form-label">Horsepower</label>
+                    <input type="number" class="form-control" id="carHorsepower" placeholder="Enter horsepower">
+                </div>
+                <div class ="mb-3">
+                    <label for="carAcceleration" class="form-label">0-60 mph</label>
+                    <input type="float" class="form-control" id="carAcceleration" placeholder="Enter 0-60 mph (seconds)">
+                </div>
+                <div class ="mb-3">
+                    <label for="carWeight" class="form-label">Weight</label>
+                    <input type="number" class="form-control" id="carWeight" placeholder="Enter weight">
+                </div>
+                <button type="submit" class="btn btn-primary" id="AddCarButton">Add Car</button>
+            </form>
+        </div>
+
+        <!-- Footer -->
+        <footer class="container mt-5 mb-5 text-center text-muted small">
+            <p>Produced by Toby Greenwood for his Programming Black module at Durham University</p>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <script src="index.js"></script>
+
+    </body>
+</html>

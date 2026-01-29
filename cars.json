@@ -1,0 +1,47 @@
+{
+  "1": {
+    "carName": "BMW M3 G80",
+    "description": "The BMW M3 G80 is a high-performance sports sedan known for its potent twin-turbo inline-six S58 engine (473-510 hp), available with manual or 8-speed auto, RWD or M xDrive AWD, offering immense grip, precise handling, and advanced tech for a superb daily performance experience, despite its controversial styling, especially the large front grille. It blends raw power with surprising comfort and practicality, featuring adjustable M suspension, supportive seats, a digital cockpit, and customizable drive modes.",
+    "image": "../Images/BMW-M3.webp",
+    "year": 2021,
+    "horsepower": 510,
+    "acceleration": "3.8s",
+    "weight": "1625kg"
+  },
+  "2": {
+    "carName": "Porsche 911 Turbo S",
+    "description": "The Porsche 911 Turbo S (992.2) is the pinnacle of the 911 line, blending extreme performance with all-weather usability, featuring a new hybrid powertrain with a 3.6L twin-turbo flat-six and electric motor for 701 hp, delivering 0-62mph in 2.5 seconds and a 200mph top speed, all wrapped in advanced tech like electric turbochargers, PDCC, and signature Turbonite accents for stunning dynamics and daily comfort.",
+    "image": "../Images/Porsche-911.jpg",
+    "year": 2020,
+    "horsepower": 701,
+    "acceleration": "2.7s",
+    "weight": "1670kg"
+  },
+  "3": {
+    "carName": "Koenigsegg Jesko Attack",
+    "description": "The Koenigsegg Jesko Attack is a track-focused hypercar variant featuring extreme aerodynamics for maximum downforce, including a huge rear wing and front splitter, powered by a 1600hp twin-turbo V8 with a revolutionary 9-speed Light Speed Transmission (LST) for lightning-fast gear changes, delivering immense cornering grip and performance on circuits, unlike the Absolut's top-speed focus.",
+    "image": "../Images/Koenigsegg-Jesko-Attack.webp",
+    "year": 2019,
+    "horsepower": 1600,
+    "acceleration": "2.6s",
+    "weight": "1280kg"
+  },
+  "4": {
+    "carName": "Ferrari 812 Superfast",
+    "description": "The Ferrari 812 Superfast is a front-engined V12 grand tourer, successor to the F12 Berlinetta, known for its powerful 6.5L naturally aspirated engine producing 800 cv (789 hp), achieving 0-60 mph in 2.9s and a 211 mph top speed, blending extreme performance with luxurious comfort for both track and long journeys, featuring advanced tech like rear-wheel steering and active aerodynamics for incredible handling.",
+    "image": "../Images/ferrari-812-superfast.jpg",
+    "year": 2017,
+    "horsepower": 789,
+    "acceleration": "2.9s",
+    "weight": "1670kg"
+  },
+  "5": {
+    "carName": "Lamborghini Aventador SVJ",
+    "description": "The Lamborghini Aventador SVJ (Super Veloce Jota) is the ultimate track-focused Aventador, featuring a roaring naturally aspirated 6.5L V12 engine producing 770 horsepower, aggressive aerodynamics with active aero (ALA 2.0) for maximum downforce, extensive carbon fiber for lightweight construction, and advanced tech like Lamborghini Dynamic Vehicle Dynamics (LDVA) and Rear-wheel Steering, enabling blistering acceleration (0-62 mph in 2.8s) and record-setting Nürburgring lap times.",
+    "image": "../Images/lamboghini-aventador_svj.webp",
+    "year": 2018,
+    "horsepower": 770,
+    "acceleration": "2.8s",
+    "weight": "1575kg"
+  }
+}

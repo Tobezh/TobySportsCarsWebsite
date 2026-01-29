@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+.textbox-style {
+    color: black;
+    font-family: Inter;
+    padding: 10px;
+    border: 2px;
+    border-radius: 20px;
+    background-color: rgba(248, 249, 250, 0.8);
+    text-align: center;
+}
+
+.heading-style {
+    font-family: Montserrat;
+    padding: 5px;
+    text-align: center;
+}
+
+.image-style {
+    height: 300px;
+    width: 400px;
+    border: 3px solid rgba(0, 0, 250, 0.1);
+    border-radius: 20px;
+    display: block;
+    margin: 0 auto; /* Center the image horizontally */
+    object-fit: cover;
+    object-position: center;
+    box-shadow: 0 8px 16px rgba(0, 0, 255, 0.15);
+    transition: all 0.3s ease;
+}
+
+.image-style:hover {
+    transform: scale(1.02);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+#Introduction,
+#Cars,
+#CarVoting,
+#SubmitVoteForm {
+    scroll-margin-top: 100px;
+}

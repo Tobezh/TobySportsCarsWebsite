@@ -1,0 +1,4 @@
+{
+  "watch": ["server.js", "client"],
+  "ext": "js,html,css"
+}
